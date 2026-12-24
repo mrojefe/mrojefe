@@ -10,12 +10,12 @@ Software engineer I build products for African markets, where opportunities stan
 
 ## What I'm working on
 
-**[MEOCE](https://meocehub.com)**: market data, charts and analytics for the BRVM (the West African regional stock exchange). Live prices, a Next.js front end, a FastAPI + PostgreSQL backend, and WhatsApp alerts.
+**[MEOCE](https://meocehub.com)** at  [Beojefe](https://beojefe.com): market data, charts and analytics for the BRVM (the West African regional stock exchange). Live prices, a Next.js front end, a FastAPI + PostgreSQL backend, and WhatsApp alerts.
  I build software for African users.
 
 ## Tools I use most
 
-Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, Docker, Tailscale, GitHub Actions,cortexgate/cgspec.
+Python, PostgreSQL, Redis, Docker, Tailscale, GitHub Actions,claude code ,antigravity.
 
 ## Contact
 
