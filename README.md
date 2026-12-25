@@ -6,12 +6,11 @@
 <img src="https://img.shields.io/badge/Security-Zero--Trust%20%7C%20OpenBao-f59e0b?style=flat-square" />
 </p>
 
-Software engineer I build products for African markets, where opportunities stand.
+reading research paper and building stuff.
 
-## What I'm working on
+## What I'm  doing
 
-**[MEOCE](https://meocehub.com)** at  [Beojefe](https://beojefe.com): market data, charts and analytics for the BRVM (the West African regional stock exchange). Live prices, a Next.js front end, a FastAPI + PostgreSQL backend, and WhatsApp alerts.
- I build software for African users.
+**[MEOCE](https://meocehub.com)** at  [Beojefe](https://beojefe.com): market data, charts and analytics for the BRVM (the West African regional stock exchange). Live prices, a Next.js front end, a FastAPI + PostgreSQL backend
 
 ## Tools I use most
 
